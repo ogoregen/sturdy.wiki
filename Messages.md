@@ -1,4 +1,4 @@
-_[core/messages.php](https://github.com/sturdy/allegro/blob/main/src/core/messages.php)_
+_[core/messages.php](https://github.com/ogoregen/sturdy/blob/main/sturdy/Messages.php)_
 
 Cookie based messages that can be retrieved from different views after redirecting.
 ```php
