@@ -1,4 +1,4 @@
-Model classes represent database tables, and their instances database records. After they are created in [models.php](https://github.com/ogoregen/allegro/blob/main/src/models.php), the corresponding database table needs to be created manually.
+Model classes represent database tables, and their instances database records. After they are created in [models.php](https://github.com/ogoregen/sturdy/blob/main/app/models.php), the corresponding database table needs to be created manually.
 
 A model representing an user is used for demonstration in this document.
 
