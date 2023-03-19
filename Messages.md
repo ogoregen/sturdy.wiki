@@ -16,8 +16,8 @@ Upon retrieving, messages are deleted.
 ## Displaying Messages
 ```php
 <?php foreach($messages as $message): ?>
-  <div class="lbr-alert <?php echo $message["level"] ?>">
-    <p><?php echo $message["body"] ?></p>
+  <div class="lbr-alert <?= $message["level"] ?>">
+    <p><?= $message["body"] ?></p>
   </div>
 <?php endforeach ?>
 ```
